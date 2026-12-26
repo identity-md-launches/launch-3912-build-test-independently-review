@@ -1,0 +1,26 @@
+{
+  "kind": "evm_contracts",
+  "contracts": [
+    {
+      "contract": "PlaneSoundNFT",
+      "constructorArgs": []
+    },
+    {
+      "contract": "MockPlaneArtNFT",
+      "constructorArgs": []
+    },
+    {
+      "contract": "MockPlaneLevelCascade",
+      "constructorArgs": []
+    },
+    {
+      "contract": "PlaneSoundBinder",
+      "constructorArgs": [
+        "$contract:PlaneSoundNFT",
+        "$contract:MockPlaneArtNFT",
+        "$contract:MockPlaneLevelCascade"
+      ]
+    }
+  ],
+  "notes": "On Sepolia, PlaneSoundBinder uses PlaneSoundNFT for sound ownership and allows bindings only to MockPlaneArtNFT and MockPlaneLevelCascade. Both sound contracts fix the treasury at 0x293a101C65A367263141E0F354f1c6fCD190CEf3 in source."
+}
